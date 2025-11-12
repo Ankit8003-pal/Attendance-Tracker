@@ -1,0 +1,16 @@
+============= Attendance Report =============
+Generated On: 2025-11-12 02:51:34 PM
+
+Student Name		Check-in Time
+-------------------------------------------
+Ankit Kumar		10:20AM
+Harsh Sharma		10:20AM
+Raj Tilak		12:30PM
+Ravi		11:10AM
+Raja		12:20AM
+
+-------------------------------------------
+Total Present: 5
+Total Absent:  5
+Class Strength: 10
+=============================================
